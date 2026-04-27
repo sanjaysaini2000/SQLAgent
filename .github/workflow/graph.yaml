@@ -1,0 +1,6 @@
+nodes:
+  - id: sql-agent
+    type: agent
+    definition: ../agents/sql-agent.agent.md
+    implementation: ../plugins/db-plugin.js
+edges: []

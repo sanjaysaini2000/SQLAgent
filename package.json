@@ -1,0 +1,28 @@
+{
+  "name": "sql-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A custom VS Code Copilot agent for executing SQL queries against multiple database systems",
+  "main": "plugins/db-plugin.js",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "sql",
+    "agent",
+    "copilot",
+    "database",
+    "query"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "mssql": "^12.5.0",
+    "pg": "^8.11.0",
+    "sqlite3": "^6.0.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
